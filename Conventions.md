@@ -61,6 +61,31 @@ pipeline.directive.html <br>
 pipeline.modal.html <br>
 
 
+##Angular Modules Names
+The angular module names should loosely follow the file naming rules for the JavaScript files.
+
+**[namespace].[module].[artifactType]**
+
+Namespace:<br>
+- spinnaker: core spinnaker code
+- aws: aws specific code
+- gce: gce specific code
+
+**Example** <br>
+File Name: pipeline.controller.js
+```javascript
+'use strict';
+
+export.module = angular
+  .module('spinnaker.pipeline.controller', [])  
+  .controller('pipelineController', function() {
+     // controller stuff
+  })
+  .name:
+```
+
+***
+
 ##Webpack Conventions
 With the introduction of webpack to the deck application we now have 2 module systems in play:
 
