@@ -20,7 +20,7 @@ app/scripts/modules
 </pre>
 
 ####Javascript Files
-[moduleName].[artifactType].js
+**[moduleName].[artifactType].js**
 
 Artifact Types:<br>
 - controller
@@ -39,10 +39,17 @@ pipelineSelector.directive.js <br>
 Name the tests the same as the file under test and append **.spec.js**
 
 **Example**<br>
-File under test:  pipeline.controller.js
-Test name
+
+File under test: <br>
+ `pipeline.controller.js `
+
+Test name: <br>
+` pipeline.controller.spec.js`
+
 
 ####Html Files
+
+
 ##Webpack Conventions
 With the introduction of webpack to the deck application we now have 2 module systems in play:
 
