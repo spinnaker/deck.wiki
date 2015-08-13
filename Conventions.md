@@ -47,7 +47,18 @@ Test name: <br>
 ` pipeline.controller.spec.js`
 
 
-####Html Files
+####HTML Files
+**[moduleName].[templateType].html**
+
+Template Types:<br>
+- directive: if the template is included in a directive via templateUrl
+- include: if the template is used via ng-include 
+- modal: if the template is used in a modal
+- view: if the template is used in a ui-routers ng-view
+
+**Examples** <br>
+pipeline.directive.html <br>
+pipeline.modal.html <br>
 
 
 ##Webpack Conventions
