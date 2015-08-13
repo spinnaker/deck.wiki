@@ -40,3 +40,22 @@ module.exports = angular
   .name;
 ```
 
+###Export HTML Files
+HTML templates can also be required via the CommonsJS.  This is is useful for directives that that use templateUrl.
+
+**NOTE:**  The require statements needs to be outside the angular module declaration to ensure that the template is added to the the Angular $templateCache.
+
+```javascript
+'use strict'
+
+let myTemplate = require('../../pathTo.html');         // <- ensures added to $templateCache
+
+module.exports = angular
+  .module('my.module.name', [])
+  .directive('myDirective', function() {
+    return {
+       templateUrl: myTemplate // <- a variable that resolves to the key in the $templateCache
+    }
+  })
+  .name
+```
