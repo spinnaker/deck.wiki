@@ -1,6 +1,48 @@
 ##Style Guide
 Use [Todd Mottos Angular Style Guide](https://github.com/toddmotto/angularjs-styleguide#angular-wrapper-references) as a starting point
 
+##Naming Conventions
+####Directories/Modules
+All files that have a close relation should reside in the same file structure. This includes html, js, less/css, and unit test files.
+
+**Example** <br>
+We have a module that is responsible for viewing a cluster. This would probably be called the cluster module.  The file structure would look something like this:
+
+<pre>
+app/scripts/modules 
+├── cluster 
+│   ├── cluster.module.js
+│   ├── cluster.service.js
+│   ├── cluster.service.spec.js
+│   ├── clusterToggles.directive.html
+│   └── clusterToggles.directive.js
+
+</pre>
+
+####Javascript Files
+[moduleName].[artifactType].js
+
+Artifact Types:<br>
+- controller
+- service
+- directive
+- provider
+- values
+- constants
+
+**Examples** <br>
+pipeline.controller.js <br>
+pipeline.service.js <br>
+pipelineSelector.directive.js <br>
+
+####Unit Test Files
+Name the tests the same as the file under test and append **.spec.js**
+
+**Example**<br>
+File under test:  pipeline.controller.js
+Test name
+
+####Html Files
 ##Webpack Conventions
 With the introduction of webpack to the deck application we now have 2 module systems in play:
 
@@ -57,5 +99,5 @@ module.exports = angular
        templateUrl: myTemplate // <- a variable that resolves to the key in the $templateCache
     }
   })
-  .name
+  .name;
 ```
