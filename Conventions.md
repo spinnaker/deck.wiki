@@ -9,6 +9,7 @@
 * [Webpack Conventions](#webpack-conventions)
   * [Export Angular Module Name](#export-angular-module-name)
   * [Export HTML Files](#export-html-files)
+* [ES6](#es6)
 
 ##Style Guide
 Use <a href="https://github.com/toddmotto/angularjs-styleguide" target="_blank">Todd Motto's Angular Style Guide</a> as a starting point
@@ -156,3 +157,14 @@ module.exports = angular
   })
   .name;
 ```
+
+##ES6
+
+Webpack runs all the JavaScript files through the <a href="https://babeljs.io/" target="_blank">Babel JS</a> transpiler.  
+
+This allows the use of ES6/ES2015 features until browsers obtain feature parity.  
+However, because Bable was introduced to the project after about a year of development (July 2015) there is limited use in the source code.  
+
+At the time of this writing(Aug 2015). ES6 usage has been limited to:
+* `let`: for block scoped variables
+* `const`: for constant variables
