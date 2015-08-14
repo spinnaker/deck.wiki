@@ -1,12 +1,20 @@
 ##TOC
-* [Style Guide](#Style-Guide)
-* [Naming Conventions](#Naming-Conventions)
+* [Style Guide](#style-guide)
+* [Naming Conventions](#naming-conventions)
+  * [Directories](#directories)
+  * [JavaScript File](#javascript-files)
+  * [Unit Test Files](#unit-test-files)
+  * [HTML Files](#html-files)
+* [Angular Modules Names](#angular-module-names)
+* [Webpack Conventions](#webpack-conventions)
+  * [Export Angular Module Name](#export-angular-module-name)
+  * [Export HTML Files](#export-html-files)
 
 ##Style Guide
 Use <a href="https://github.com/toddmotto/angularjs-styleguide" target="_blank">Todd Motto's Angular Style Guide</a> as a starting point
 
 ##Naming Conventions
-####Directories/Modules
+####Directories
 All files that have a close relation should reside in the same file structure. This includes html, js, less/css, and unit test files.
 
 **Example** <br>
