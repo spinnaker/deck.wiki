@@ -1,5 +1,5 @@
 ##Style Guide
-Use [Todd Mottos Angular Style Guide](https://github.com/toddmotto/angularjs-styleguide#angular-wrapper-references) as a starting point
+Use [Todd Motto's Angular Style Guide](https://github.com/toddmotto/angularjs-styleguide#angular-wrapper-references) as a starting point
 
 ##Naming Conventions
 ####Directories/Modules
