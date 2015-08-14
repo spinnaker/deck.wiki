@@ -1,3 +1,7 @@
+##TOC
+* [Style Guide](#Style-Guide)
+* [Naming Conventions](#Naming-Conventions)
+
 ##Style Guide
 Use <a href="https://github.com/toddmotto/angularjs-styleguide" target="_blank">Todd Motto's Angular Style Guide</a> as a starting point
 
