@@ -77,7 +77,7 @@ File Name: pipeline.controller.js
 'use strict';
 
 export.module = angular
-  .module('spinnaker.pipeline.controller', [])  
+  .module('spinnaker.core.pipeline.controller', [])  
   .controller('pipelineController', function() {
      // controller stuff
   })
@@ -103,7 +103,7 @@ File name: **my.service.js**
 'use strict';
 
 module.exports = angular
-  .module('my.module.service', [])
+  .module('spinnaker.core.my.service', [])
   .factory('myService', function() {
     // service stuff
   })
@@ -136,7 +136,7 @@ HTML templates can also be required via the CommonsJS.  This is is useful for di
 let myTemplate = require('../../pathTo.html');         // <- ensures added to $templateCache
 
 module.exports = angular
-  .module('my.module.name', [])
+  .module('spinnaker.aws.my.module.name', [])
   .directive('myDirective', function() {
     return {
        templateUrl: myTemplate // <- a variable that resolves to the key in the $templateCache
