@@ -1,5 +1,5 @@
 ##Style Guide
-Use [Todd Motto's Angular Style Guide](https://github.com/toddmotto/angularjs-styleguide#angular-wrapper-references) as a starting point
+Use <a href="https://github.com/toddmotto/angularjs-styleguide" target="_blank">Todd Motto's Angular Style Guide</a> as a starting point
 
 ##Naming Conventions
 ####Directories/Modules
@@ -51,10 +51,10 @@ Test name: <br>
 **[moduleName].[templateType].html**
 
 Template Types:<br>
-- directive: if the template is included in a directive via templateUrl
-- include: if the template is used via ng-include 
+- directive: if the template is included in a directive via `templateUrl`
+- include: if the template is used via `ng-include` 
 - modal: if the template is used in a modal
-- view: if the template is used in a ui-routers ng-view
+- view: if the template is used in a ui-router's `ng-view`
 
 **Examples** <br>
 pipeline.directive.html <br>
@@ -67,9 +67,9 @@ The angular module names should loosely follow the file naming rules for the Jav
 **[namespace].[module].[artifactType]**
 
 Namespace:<br>
-- spinnaker: core spinnaker code
-- aws: aws specific code
-- gce: gce specific code
+- spinnaker.core: core Spinnaker code
+- spinnaker.aws: AWS-specific code
+- spinnaker.gce: GCE-specific code
 
 **Example** <br>
 File Name: pipeline.controller.js
@@ -89,7 +89,7 @@ export.module = angular
 ##Webpack Conventions
 With the introduction of webpack to the deck application we now have 2 module systems in play:
 
-1. The angular module system which is used for Dependency Injection(DI).
+1. The angular module system which is used for Dependency Injection (DI).
 1. The CommonsJS style that is used for file system level dependency resolution.
 
 These 2 systems play nicely together as long as you follow a few conventions.
@@ -110,7 +110,7 @@ module.exports = angular
   .name;   // <-- This returns the name of the module ('my.module.service') for Angular Dependency Injection.
 ```
 
-We can **require** this CommonsJS style module by it’s relative path file name as an Angular dependency in another module.
+We can **require** this CommonsJS style module by its relative path file name as an Angular dependency in another module.
 
 ```javascript
 'use strict';
@@ -126,9 +126,9 @@ module.exports = angular
 ```
 
 ###Export HTML Files
-HTML templates can also be required via the CommonsJS.  This is is useful for directives that that use templateUrl.
+HTML templates can also be required via the CommonsJS.  This is is useful for directives that use `templateUrl`.
 
-**NOTE:**  The require statements needs to be outside the angular module declaration to ensure that the template is added to the the Angular $templateCache.
+**NOTE:**  The require statements needs to be outside the angular module declaration to ensure that the template is added to the the Angular `$templateCache`.
 
 ```javascript
 'use strict'
