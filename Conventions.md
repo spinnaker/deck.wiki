@@ -47,6 +47,7 @@ Artifact Types:<br>
 pipeline.controller.js <br>
 pipeline.service.js <br>
 pipelineSelector.directive.js <br>
+feedback.modal.controller.js (slight deviation from other examples)<br>
 
 ####Unit Test Files
 Name the tests the same as the file under test and append **.spec.js**
