@@ -147,13 +147,11 @@ HTML templates can also be required via the CommonsJS.  This is is useful for di
 ```javascript
 'use strict'
 
-let myTemplate = require('../../pathTo.html');         // <- ensures added to $templateCache
-
 module.exports = angular
   .module('spinnaker.aws.my.module.name', [])
   .directive('myDirective', function() {
     return {
-       templateUrl: myTemplate // <- a variable that resolves to the key in the $templateCache
+       templateUrl: require('../../pathTo.html')
     }
   })
   .name;
