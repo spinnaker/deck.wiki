@@ -5,6 +5,7 @@
   * [JavaScript File](#javascript-files)
   * [Unit Test Files](#unit-test-files)
   * [HTML Files](#html-files)
+* [CSS](#css)
 * [Angular Modules Names](#angular-module-names)
 * [Webpack Conventions](#webpack-conventions)
   * [Export Angular Module Name](#export-angular-module-name)
@@ -97,6 +98,22 @@ export.module = angular
      // controller stuff
   })
   .name:
+```
+
+***
+
+##CSS
+Deck uses LESS to generate CSS. If you need to customize the CSS for a component, create a LESS file with the same name as the component, e.g. `pipeline.component.less`. Scope the CSS changes to the component:
+```less
+@import "../less/imports/commonImports.less";
+
+pipeline {
+  display: block;
+  background-color: @light_blue_background;
+  h3 {
+    font-size: 90%;
+  }
+}
 ```
 
 ***
