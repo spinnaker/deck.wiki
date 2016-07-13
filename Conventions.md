@@ -38,7 +38,8 @@ app/scripts/modules
 Artifact Types:<br>
 - controller
 - service
-- directive
+- component
+- directive (deprecated - favor use of components)
 - provider
 - values
 - constants
@@ -46,7 +47,7 @@ Artifact Types:<br>
 **Examples** <br>
 pipeline.controller.js <br>
 pipeline.service.js <br>
-pipelineSelector.directive.js <br>
+pipelineSelector.component.js <br>
 feedback.modal.controller.js (slight deviation from other examples)<br>
 
 ####Unit Test Files
@@ -65,13 +66,13 @@ Test name: <br>
 **[moduleName].[templateType].html**
 
 Template Types:<br>
-- directive: if the template is included in a directive via `templateUrl`
+- component: if the template is included in a component via `templateUrl`
 - include: if the template is used via `ng-include` 
 - modal: if the template is used in a modal
 - view: if the template is used in a ui-router's `ng-view`
 
 **Examples** <br>
-pipeline.directive.html <br>
+pipeline.component.html <br>
 pipeline.modal.html <br>
 
 
@@ -162,8 +163,13 @@ module.exports = angular
 Webpack runs all the JavaScript files through the <a href="https://babeljs.io/" target="_blank">Babel JS</a> transpiler.  
 
 This allows the use of ES6/ES2015 features until browsers obtain feature parity.  
-However, because Bable was introduced to the project after about a year of development (July 2015) there is limited use in the source code.  
+However, because Babel was introduced to the project after about a year of development (July 2015) there is limited use in the source code.  
 
-At the time of this writing(Aug 2015). ES6 usage has been limited to:
+ES6 features we like:
 * `let`: for block scoped variables
 * `const`: for constant variables
+* arrow functions
+* object destructuring, e.g. `let [match] = collection.filter(x => x.id === id);`
+* spread/rest operators
+* default params for functions
+* string templates for multi-line strings or simple substitutions
