@@ -103,7 +103,7 @@ export.module = angular
 ***
 
 ##CSS
-Deck uses LESS to generate CSS. If you need to customize the CSS for a component, create a LESS file with the same name as the component, e.g. `pipeline.component.less`. Scope the CSS changes to the component:
+Deck uses LESS to generate CSS. If you need to customize the CSS for a component, create a LESS file with the same name as the component, e.g. `pipeline.component.less`. Favor [BEM](http://getbem.com/) for class names, and restrict the CSS to the component:
 ```less
 @import "../less/imports/commonImports.less";
 
@@ -112,6 +112,12 @@ pipeline {
   background-color: @light_blue_background;
   h3 {
     font-size: 90%;
+  }
+  .pipeline-stage {
+    padding: 10px;
+  }
+  .pipeline-stage-active {
+    font-weight: 600;
   }
 }
 ```
