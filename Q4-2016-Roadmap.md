@@ -1,4 +1,4 @@
-## Q2 2017 Update
+## (Q2 2017 Update)
 The ngUpgrade story was a bit of a disaster, but we're finding React pretty nice to work with, and the migration to React is going faster and easier than any of us expected! So...Goal #1 is out. Goal #2 is still in the works for this quarter. Goal #3 is in progress, and we're hoping to have something in place by the end of the quarter.
 ***
 
