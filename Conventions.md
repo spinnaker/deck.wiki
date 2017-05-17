@@ -1,17 +1,3 @@
-## TOC
-* [Style Guide](#style-guide)
-* [Naming Conventions](#naming-conventions)
-  * [Directories](#directories)
-  * [JavaScript File](#javascript-files)
-  * [Unit Test Files](#unit-test-files)
-  * [HTML Files](#html-files)
-* [CSS](#css)
-* [Angular Modules Names](#angular-module-names)
-* [Webpack Conventions](#webpack-conventions)
-  * [Export Angular Module Name](#export-angular-module-name)
-  * [Export HTML Files](#export-html-files)
-* [ES6](#es6)
-
 ## New Development
 We are in the process of migrating Deck from Angular 1 to React. You're welcome to write React for any new features, although it's not a well established or documented process yet.
 
@@ -29,9 +15,6 @@ Imports should be ordered as follows:
 * any .less files, which should be `import`ed, not `require`d.
 
 When importing, there should be a space between curly brackets, e.g. `{ module }`, not `{module}`. Like most things in the codebase (including the import styles above), you'll see a mix of both styles, as we often do not settle on a convention until we've written quite a bit of code, and we often do not update existing code unless we're already in a file making changes.
-
-## Style Guide
-Use <a href="https://github.com/toddmotto/angularjs-styleguide" target="_blank">Todd Motto's Angular Style Guide</a> as a starting point
 
 ## Naming Conventions
 
