@@ -137,7 +137,9 @@ With the introduction of webpack to the deck application we now have 2 module sy
 
 These 2 systems play nicely together as long as you follow a few conventions.
 
-## ES2015
+## Javascript
+
+### ES2015
 
 Prefer ES2015 features when possible; avoid using lodash for things like iteration, map, filter unless it results in cleaner, easier to read code.
 
@@ -149,3 +151,50 @@ ES2015 features we strongly favor:
 * spread/rest operators
 * default params for functions
 * string templates for multi-line strings or simple substitutions
+
+### Setting State in Promises
+
+Relying on a promise to `setState` can introduce a memory leak if the react component unmounts while the promise is pending.
+This can be prevented by wrapping the promise in a RxJS observable and taking values until a separate notifier observable emits.
+
+```javascript
+import * as React from 'react';
+import { Observable, Subject } from 'rxjs';
+
+import { ApplicationReader, IApplicationSummary } from 'core/application';
+
+interface IExampleComponentState {
+  applications: IApplicationSummary[];
+}
+
+export default class ExampleComponent extends React.Component<{}, IExampleComponentState> {
+  public state: IExampleComponentState = {
+    applications: [],
+  };
+
+  // Notifier observable
+  private destroy$ = new Subject();
+
+  public componentDidMount(): void {
+    Observable.fromPromise(ApplicationReader.listApplications())
+      .takeUntil(this.destroy$)
+      .subscribe(
+        applications => this.setState({ applications }),
+        err => {
+          // error handling
+        },
+      );
+  }
+
+  public componentWillUnmount(): void {
+    // emits on the notifier observable, completing the promise observable.
+    this.destroy$.next();
+  }
+
+  public render() {
+    const { applications } = this.state;
+
+    return <p>Applications: {applications.map(({ name }) => name).join(',')}</p>;
+  }
+}
+```
