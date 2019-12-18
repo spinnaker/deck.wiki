@@ -1,7 +1,5 @@
 ## New Development
-We are in the process of migrating Deck from Angular 1 to React. You're welcome to write React for any new features, although it's not a well established or documented process yet.
-
-If you're working on a new feature and would like to stick with Angular, that's okay. We *strongly* encourage writing new Angular code in Typescript. There are plenty of examples in the codebase.
+We are in the process of migrating Deck from Angular 1 to React. Please submit all new code in React and Typescript.
 
 ## Imports
 Imports should be ordered as follows:
